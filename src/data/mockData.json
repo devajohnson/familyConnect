@@ -1,0 +1,329 @@
+{
+  "users": [
+    {
+      "id": "user-1",
+      "email": "john@family.com",
+      "full_name": "John Smith",
+      "avatar_url": "https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=150",
+      "bio": "Family patriarch, loves gardening",
+      "date_of_birth": "1965-03-15",
+      "phone": "+1-555-0101",
+      "location": "Springfield, IL",
+      "created_at": "2024-01-01T00:00:00Z",
+      "updated_at": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "user-2",
+      "email": "mary@family.com",
+      "full_name": "Mary Smith",
+      "avatar_url": "https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=150",
+      "bio": "Mother and grandmother, enjoys cooking",
+      "date_of_birth": "1968-07-22",
+      "phone": "+1-555-0102",
+      "location": "Springfield, IL",
+      "created_at": "2024-01-01T00:00:00Z",
+      "updated_at": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "user-3",
+      "email": "mike@family.com",
+      "full_name": "Michael Smith",
+      "avatar_url": "https://images.pexels.com/photos/1222271/pexels-photo-1222271.jpeg?auto=compress&cs=tinysrgb&w=150",
+      "bio": "Son, software engineer",
+      "date_of_birth": "1990-11-08",
+      "phone": "+1-555-0103",
+      "location": "Chicago, IL",
+      "created_at": "2024-01-02T00:00:00Z",
+      "updated_at": "2024-01-02T00:00:00Z"
+    },
+    {
+      "id": "user-4",
+      "email": "sarah@family.com",
+      "full_name": "Sarah Smith",
+      "avatar_url": "https://images.pexels.com/photos/733872/pexels-photo-733872.jpeg?auto=compress&cs=tinysrgb&w=150",
+      "bio": "Daughter-in-law, teacher",
+      "date_of_birth": "1992-04-12",
+      "phone": "+1-555-0104",
+      "location": "Chicago, IL",
+      "created_at": "2024-01-02T00:00:00Z",
+      "updated_at": "2024-01-02T00:00:00Z"
+    },
+    {
+      "id": "user-5",
+      "email": "emma@family.com",
+      "full_name": "Emma Smith",
+      "avatar_url": "https://images.pexels.com/photos/1542085/pexels-photo-1542085.jpeg?auto=compress&cs=tinysrgb&w=150",
+      "bio": "Granddaughter, loves art",
+      "date_of_birth": "2018-05-20",
+      "created_at": "2024-01-03T00:00:00Z",
+      "updated_at": "2024-01-03T00:00:00Z"
+    },
+    {
+      "id": "user-6",
+      "email": "lucas@family.com",
+      "full_name": "Lucas Smith",
+      "avatar_url": "https://images.pexels.com/photos/3764119/pexels-photo-3764119.jpeg?auto=compress&cs=tinysrgb&w=150",
+      "bio": "Grandson, soccer enthusiast",
+      "date_of_birth": "2020-09-10",
+      "created_at": "2024-01-03T00:00:00Z",
+      "updated_at": "2024-01-03T00:00:00Z"
+    },
+    {
+      "id": "user-7",
+      "email": "anna@family.com",
+      "full_name": "Anna Johnson",
+      "avatar_url": "https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=150",
+      "bio": "Daughter, marketing manager",
+      "date_of_birth": "1988-02-14",
+      "phone": "+1-555-0107",
+      "location": "New York, NY",
+      "created_at": "2024-01-04T00:00:00Z",
+      "updated_at": "2024-01-04T00:00:00Z"
+    }
+  ],
+  "families": [
+    {
+      "id": "family-1",
+      "name": "The Smith Family",
+      "description": "Our loving family spanning three generations",
+      "avatar_url": "https://images.pexels.com/photos/112099/pexels-photo-112099.jpeg?auto=compress&cs=tinysrgb&w=300",
+      "invite_code": "SMITH2024",
+      "created_by": "user-1",
+      "created_at": "2024-01-01T00:00:00Z",
+      "updated_at": "2024-01-01T00:00:00Z"
+    }
+  ],
+  "family_members": [
+    { "id": "fm-1", "family_id": "family-1", "user_id": "user-1", "status": "approved", "role": "admin", "joined_at": "2024-01-01T00:00:00Z", "created_at": "2024-01-01T00:00:00Z", "updated_at": "2024-01-01T00:00:00Z" },
+    { "id": "fm-2", "family_id": "family-1", "user_id": "user-2", "status": "approved", "role": "admin", "joined_at": "2024-01-01T00:00:00Z", "created_at": "2024-01-01T00:00:00Z", "updated_at": "2024-01-01T00:00:00Z" },
+    { "id": "fm-3", "family_id": "family-1", "user_id": "user-3", "status": "approved", "role": "member", "joined_at": "2024-01-02T00:00:00Z", "created_at": "2024-01-02T00:00:00Z", "updated_at": "2024-01-02T00:00:00Z" },
+    { "id": "fm-4", "family_id": "family-1", "user_id": "user-4", "status": "approved", "role": "member", "joined_at": "2024-01-02T00:00:00Z", "created_at": "2024-01-02T00:00:00Z", "updated_at": "2024-01-02T00:00:00Z" },
+    { "id": "fm-5", "family_id": "family-1", "user_id": "user-5", "status": "approved", "role": "member", "joined_at": "2024-01-03T00:00:00Z", "created_at": "2024-01-03T00:00:00Z", "updated_at": "2024-01-03T00:00:00Z" },
+    { "id": "fm-6", "family_id": "family-1", "user_id": "user-6", "status": "approved", "role": "member", "joined_at": "2024-01-03T00:00:00Z", "created_at": "2024-01-03T00:00:00Z", "updated_at": "2024-01-03T00:00:00Z" },
+    { "id": "fm-7", "family_id": "family-1", "user_id": "user-7", "status": "approved", "role": "member", "joined_at": "2024-01-04T00:00:00Z", "created_at": "2024-01-04T00:00:00Z", "updated_at": "2024-01-04T00:00:00Z" }
+  ],
+  "family_relationships": [
+    { "id": "fr-1", "family_id": "family-1", "user_id": "user-1", "related_user_id": "user-2", "relationship_type": "spouse" },
+    { "id": "fr-2", "family_id": "family-1", "user_id": "user-1", "related_user_id": "user-3", "relationship_type": "father" },
+    { "id": "fr-3", "family_id": "family-1", "user_id": "user-2", "related_user_id": "user-3", "relationship_type": "mother" },
+    { "id": "fr-4", "family_id": "family-1", "user_id": "user-1", "related_user_id": "user-7", "relationship_type": "father" },
+    { "id": "fr-5", "family_id": "family-1", "user_id": "user-2", "related_user_id": "user-7", "relationship_type": "mother" },
+    { "id": "fr-6", "family_id": "family-1", "user_id": "user-3", "related_user_id": "user-4", "relationship_type": "spouse" },
+    { "id": "fr-7", "family_id": "family-1", "user_id": "user-3", "related_user_id": "user-5", "relationship_type": "father" },
+    { "id": "fr-8", "family_id": "family-1", "user_id": "user-4", "related_user_id": "user-5", "relationship_type": "mother" },
+    { "id": "fr-9", "family_id": "family-1", "user_id": "user-3", "related_user_id": "user-6", "relationship_type": "father" },
+    { "id": "fr-10", "family_id": "family-1", "user_id": "user-4", "related_user_id": "user-6", "relationship_type": "mother" },
+    { "id": "fr-11", "family_id": "family-1", "user_id": "user-1", "related_user_id": "user-5", "relationship_type": "grandfather" },
+    { "id": "fr-12", "family_id": "family-1", "user_id": "user-2", "related_user_id": "user-5", "relationship_type": "grandmother" },
+    { "id": "fr-13", "family_id": "family-1", "user_id": "user-1", "related_user_id": "user-6", "relationship_type": "grandfather" },
+    { "id": "fr-14", "family_id": "family-1", "user_id": "user-2", "related_user_id": "user-6", "relationship_type": "grandmother" },
+    { "id": "fr-15", "family_id": "family-1", "user_id": "user-5", "related_user_id": "user-6", "relationship_type": "sister" },
+    { "id": "fr-16", "family_id": "family-1", "user_id": "user-3", "related_user_id": "user-7", "relationship_type": "brother" }
+  ],
+  "posts": [
+    {
+      "id": "post-1",
+      "family_id": "family-1",
+      "user_id": "user-1",
+      "content": "What a beautiful day for a family barbecue! Grateful for moments like these with everyone.",
+      "media_urls": ["https://images.pexels.com/photos/1557893/pexels-photo-1557893.jpeg?auto=compress&cs=tinysrgb&w=600"],
+      "visibility": "family",
+      "created_at": "2024-06-15T14:30:00Z",
+      "updated_at": "2024-06-15T14:30:00Z"
+    },
+    {
+      "id": "post-2",
+      "family_id": "family-1",
+      "user_id": "user-2",
+      "content": "Just finished baking my famous apple pie for Sunday dinner. Can't wait to share it with the grandkids!",
+      "media_urls": ["https://images.pexels.com/photos/6287763/pexels-photo-6287763.jpeg?auto=compress&cs=tinysrgb&w=600"],
+      "visibility": "family",
+      "created_at": "2024-06-14T18:00:00Z",
+      "updated_at": "2024-06-14T18:00:00Z"
+    },
+    {
+      "id": "post-3",
+      "family_id": "family-1",
+      "user_id": "user-3",
+      "content": "Emma's soccer game was amazing today! She scored two goals! So proud of our little champion.",
+      "media_urls": ["https://images.pexels.com/photos/4775612/pexels-photo-4775612.jpeg?auto=compress&cs=tinysrgb&w=600"],
+      "visibility": "family",
+      "created_at": "2024-06-13T16:45:00Z",
+      "updated_at": "2024-06-13T16:45:00Z"
+    },
+    {
+      "id": "post-4",
+      "family_id": "family-1",
+      "user_id": "user-7",
+      "content": "Missing everyone back home! Sending love from NYC. This city never sleeps but I sure do miss family dinners.",
+      "media_urls": ["https://images.pexels.com/photos/466685/pexels-photo-466685.jpeg?auto=compress&cs=tinysrgb&w=600"],
+      "visibility": "family",
+      "created_at": "2024-06-12T20:15:00Z",
+      "updated_at": "2024-06-12T20:15:00Z"
+    },
+    {
+      "id": "post-5",
+      "family_id": "family-1",
+      "user_id": "user-4",
+      "content": "Lucas said his first full sentence today! 'I love you mommy' - my heart just melted.",
+      "media_urls": [],
+      "visibility": "family",
+      "created_at": "2024-06-11T09:30:00Z",
+      "updated_at": "2024-06-11T09:30:00Z"
+    }
+  ],
+  "post_reactions": [
+    { "id": "re-1", "post_id": "post-1", "user_id": "user-2", "reaction_type": "love", "created_at": "2024-06-15T14:35:00Z" },
+    { "id": "re-2", "post_id": "post-1", "user_id": "user-3", "reaction_type": "like", "created_at": "2024-06-15T14:40:00Z" },
+    { "id": "re-3", "post_id": "post-1", "user_id": "user-4", "reaction_type": "love", "created_at": "2024-06-15T15:00:00Z" },
+    { "id": "re-4", "post_id": "post-2", "user_id": "user-1", "reaction_type": "love", "created_at": "2024-06-14T18:10:00Z" },
+    { "id": "re-5", "post_id": "post-2", "user_id": "user-5", "reaction_type": "like", "created_at": "2024-06-14T18:20:00Z" },
+    { "id": "re-6", "post_id": "post-3", "user_id": "user-1", "reaction_type": "wow", "created_at": "2024-06-13T16:50:00Z" },
+    { "id": "re-7", "post_id": "post-3", "user_id": "user-2", "reaction_type": "love", "created_at": "2024-06-13T17:00:00Z" },
+    { "id": "re-8", "post_id": "post-4", "user_id": "user-1", "reaction_type": "sad", "created_at": "2024-06-12T20:20:00Z" },
+    { "id": "re-9", "post_id": "post-4", "user_id": "user-2", "reaction_type": "love", "created_at": "2024-06-12T20:25:00Z" },
+    { "id": "re-10", "post_id": "post-5", "user_id": "user-1", "reaction_type": "love", "created_at": "2024-06-11T09:35:00Z" },
+    { "id": "re-11", "post_id": "post-5", "user_id": "user-2", "reaction_type": "love", "created_at": "2024-06-11T10:00:00Z" },
+    { "id": "re-12", "post_id": "post-5", "user_id": "user-3", "reaction_type": "love", "created_at": "2024-06-11T09:40:00Z" }
+  ],
+  "comments": [
+    { "id": "com-1", "post_id": "post-1", "user_id": "user-2", "content": "Best burgers ever, honey! Can't wait for next weekend.", "created_at": "2024-06-15T14:40:00Z", "updated_at": "2024-06-15T14:40:00Z" },
+    { "id": "com-2", "post_id": "post-1", "user_id": "user-3", "content": "Thanks Dad! Lucas already asking when the next one is.", "created_at": "2024-06-15T15:00:00Z", "updated_at": "2024-06-15T15:00:00Z" },
+    { "id": "com-3", "post_id": "post-2", "user_id": "user-5", "content": "Grandma's apple pie is the BEST!", "created_at": "2024-06-14T18:25:00Z", "updated_at": "2024-06-14T18:25:00Z" },
+    { "id": "com-4", "post_id": "post-3", "user_id": "user-2", "content": "Our little superstar! Grandpa and I are so proud!", "created_at": "2024-06-13T17:05:00Z", "updated_at": "2024-06-13T17:05:00Z" },
+    { "id": "com-5", "post_id": "post-4", "user_id": "user-1", "content": "Miss you too, sweetie. Come visit soon!", "created_at": "2024-06-12T20:25:00Z", "updated_at": "2024-06-12T20:25:00Z" }
+  ],
+  "albums": [
+    {
+      "id": "album-1",
+      "family_id": "family-1",
+      "user_id": "user-1",
+      "name": "Family Reunion 2024",
+      "description": "Our annual summer gathering",
+      "cover_url": "https://images.pexels.com/photos/122356/pexels-photo-122356.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "created_at": "2024-06-01T00:00:00Z",
+      "updated_at": "2024-06-01T00:00:00Z"
+    },
+    {
+      "id": "album-2",
+      "family_id": "family-1",
+      "user_id": "user-4",
+      "name": "Kids Growing Up",
+      "description": "Precious moments of Emma and Lucas",
+      "cover_url": "https://images.pexels.com/photos/175658/pexels-photo-175658.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "created_at": "2024-05-15T00:00:00Z",
+      "updated_at": "2024-05-15T00:00:00Z"
+    },
+    {
+      "id": "album-3",
+      "family_id": "family-1",
+      "user_id": "user-2",
+      "name": "Holiday Memories",
+      "description": "Christmas and Thanksgiving through the years",
+      "cover_url": "https://images.pexels.com/photos/1667088/pexels-photo-1667088.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "created_at": "2024-01-01T00:00:00Z",
+      "updated_at": "2024-01-01T00:00:00Z"
+    }
+  ],
+  "photos": [
+    { "id": "photo-1", "album_id": "album-1", "user_id": "user-1", "url": "https://images.pexels.com/photos/122356/pexels-photo-122356.jpeg?auto=compress&cs=tinysrgb&w=800", "caption": "The whole family together", "created_at": "2024-06-01T12:00:00Z" },
+    { "id": "photo-2", "album_id": "album-1", "user_id": "user-3", "url": "https://images.pexels.com/photos/1683975/pexels-photo-1683975.jpeg?auto=compress&cs=tinysrgb&w=800", "caption": "BBQ time!", "created_at": "2024-06-01T13:00:00Z" },
+    { "id": "photo-3", "album_id": "album-1", "user_id": "user-4", "url": "https://images.pexels.com/photos/1133957/pexels-photo-1133957.jpeg?auto=compress&cs=tinysrgb&w=800", "caption": "Kids playing in the yard", "created_at": "2024-06-01T14:00:00Z" },
+    { "id": "photo-4", "album_id": "album-1", "user_id": "user-2", "url": "https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=800", "caption": "Evening sunset", "created_at": "2024-06-01T19:00:00Z" },
+    { "id": "photo-5", "album_id": "album-2", "user_id": "user-4", "url": "https://images.pexels.com/photos/175658/pexels-photo-175658.jpeg?auto=compress&cs=tinysrgb&w=800", "caption": "Emma's first day of school", "created_at": "2024-05-15T08:00:00Z" },
+    { "id": "photo-6", "album_id": "album-2", "user_id": "user-3", "url": "https://images.pexels.com/photos/3764119/pexels-photo-3764119.jpeg?auto=compress&cs=tinysrgb&w=800", "caption": "Lucas exploring", "created_at": "2024-05-20T10:00:00Z" },
+    { "id": "photo-7", "album_id": "album-3", "user_id": "user-2", "url": "https://images.pexels.com/photos/1667088/pexels-photo-1667088.jpeg?auto=compress&cs=tinysrgb&w=800", "caption": "Christmas Eve 2023", "created_at": "2023-12-24T20:00:00Z" },
+    { "id": "photo-8", "album_id": "album-3", "user_id": "user-1", "url": "https://images.pexels.com/photos/5624736/pexels-photo-5624736.jpeg?auto=compress&cs=tinysrgb&w=800", "caption": "Opening presents", "created_at": "2023-12-25T08:00:00Z" }
+  ],
+  "events": [
+    {
+      "id": "event-1",
+      "family_id": "family-1",
+      "user_id": "user-1",
+      "title": "John's 60th Birthday Party",
+      "description": "Celebrating six decades! Join us for a surprise party.",
+      "event_type": "birthday",
+      "event_date": "2025-03-15",
+      "location": "Springfield Country Club",
+      "photo_urls": [],
+      "created_at": "2024-06-01T00:00:00Z",
+      "updated_at": "2024-06-01T00:00:00Z"
+    },
+    {
+      "id": "event-2",
+      "family_id": "family-1",
+      "user_id": "user-3",
+      "title": "Emma's Dance Recital",
+      "description": "Emma will be performing in her first dance recital!",
+      "event_type": "other",
+      "event_date": "2025-07-20",
+      "location": "Lincoln Center for the Arts",
+      "photo_urls": [],
+      "created_at": "2024-06-10T00:00:00Z",
+      "updated_at": "2024-06-10T00:00:00Z"
+    },
+    {
+      "id": "event-3",
+      "family_id": "family-1",
+      "user_id": "user-2",
+      "title": "Annual Family Reunion",
+      "description": "Our yearly summer gathering at the lake house",
+      "event_type": "other",
+      "event_date": "2025-08-10",
+      "location": "Lake Geneva, WI",
+      "photo_urls": [],
+      "created_at": "2024-06-15T00:00:00Z",
+      "updated_at": "2024-06-15T00:00:00Z"
+    },
+    {
+      "id": "event-4",
+      "family_id": "family-1",
+      "user_id": "user-7",
+      "title": "Grandma Mary's 57th Birthday",
+      "description": "A special celebration for Mom",
+      "event_type": "birthday",
+      "event_date": "2025-07-22",
+      "location": "Home",
+      "photo_urls": [],
+      "created_at": "2024-06-20T00:00:00Z",
+      "updated_at": "2024-06-20T00:00:00Z"
+    }
+  ],
+  "conversations": [
+    {
+      "id": "conv-1",
+      "is_group": false,
+      "created_at": "2024-06-10T00:00:00Z",
+      "updated_at": "2024-06-15T10:00:00Z"
+    },
+    {
+      "id": "conv-2",
+      "family_id": "family-1",
+      "is_group": true,
+      "name": "Smith Family Chat",
+      "avatar_url": "https://images.pexels.com/photos/112099/pexels-photo-112099.jpeg?auto=compress&cs=tinysrgb&w=100",
+      "created_at": "2024-01-01T00:00:00Z",
+      "updated_at": "2024-06-20T15:00:00Z"
+    }
+  ],
+  "conversation_participants": [
+    { "id": "cp-1", "conversation_id": "conv-1", "user_id": "user-1" },
+    { "id": "cp-2", "conversation_id": "conv-1", "user_id": "user-3" },
+    { "id": "cp-3", "conversation_id": "conv-2", "user_id": "user-1" },
+    { "id": "cp-4", "conversation_id": "conv-2", "user_id": "user-2" },
+    { "id": "cp-5", "conversation_id": "conv-2", "user_id": "user-3" },
+    { "id": "cp-6", "conversation_id": "conv-2", "user_id": "user-4" },
+    { "id": "cp-7", "conversation_id": "conv-2", "user_id": "user-7" }
+  ],
+  "messages": [
+    { "id": "msg-1", "conversation_id": "conv-1", "sender_id": "user-3", "content": "Hey Dad, are we still on for fishing this weekend?", "created_at": "2024-06-14T09:00:00Z" },
+    { "id": "msg-2", "conversation_id": "conv-1", "sender_id": "user-1", "content": "Absolutely! Can't wait. Saturday morning at 6am?", "created_at": "2024-06-14T09:05:00Z" },
+    { "id": "msg-3", "conversation_id": "conv-1", "sender_id": "user-3", "content": "Perfect! I'll bring the coffee and donuts.", "created_at": "2024-06-14T09:10:00Z" },
+    { "id": "msg-4", "conversation_id": "conv-2", "sender_id": "user-2", "content": "Don't forget Sunday dinner at our place this week!", "created_at": "2024-06-18T12:00:00Z" },
+    { "id": "msg-5", "conversation_id": "conv-2", "sender_id": "user-7", "content": "I'll try to make it! Work has been crazy.", "created_at": "2024-06-18T14:00:00Z" },
+    { "id": "msg-6", "conversation_id": "conv-2", "sender_id": "user-4", "content": "We'll bring dessert! Any requests?", "created_at": "2024-06-18T15:00:00Z" },
+    { "id": "msg-7", "conversation_id": "conv-2", "sender_id": "user-2", "content": "Your chocolate cake would be wonderful, Sarah!", "created_at": "2024-06-18T16:00:00Z" },
+    { "id": "msg-8", "conversation_id": "conv-2", "sender_id": "user-1", "content": "Lucas asked about the trampoline again. Maybe after dinner?", "created_at": "2024-06-19T10:00:00Z" },
+    { "id": "msg-9", "conversation_id": "conv-2", "sender_id": "user-3", "content": "Ha! That boy never runs out of energy. Fine by me!", "created_at": "2024-06-19T11:00:00Z" }
+  ]
+}
